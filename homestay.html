@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homestay Bumiharjo Syariah</title>
+    <link rel="stylesheet" href="homestay.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="top-bar">
+            <div class="contact-top"><i class="fab fa-whatsapp"></i> +62812-1588-380</div>
+            <div class="lang-top"><img src="https://flagcdn.com/w20/id.png" alt="ID"> IDR | ID</div>
+        </div>
+        <nav class="navbar">
+            <div class="logo">
+                <img src="image/logo-1.png" alt="Logo" style="height: 90px; width: auto;">
+                <div class="logo-text">Homestay Bumiharjo<br><span>Syariah</span></div>
+            </div>
+            <ul class="nav-links">
+                <li onclick="app.render('beranda')" id="nav-beranda" class="active">BERANDA</li>
+                <li onclick="app.render('kamar')" id="nav-kamar">KAMAR</li>
+                <li onclick="app.render('kearifanLokal')" id="nav-kearifanLokal">KEARIFAN LOKAL</li>
+                <li onclick="app.render('hubungiKami')" id="nav-hubungiKami">HUBUNGI KAMI</li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="app-content"></main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <img src="image/logo.jpeg" alt="Logo" style="height: 90px; width: auto;">
+                <h3>Homestay Bumiharjo<br>Syariah</h3>
+                <p>Penginapan nyaman dengan konsep syariah, asri, dan ramah keluarga di Magelang.</p>
+            </div>
+            <div class="footer-menu">
+                <h4>Menu</h4>
+                <ul>
+                    <li onclick="app.render('beranda')">Beranda</li>
+                    <li onclick="app.render('kamar')">Kamar</li>
+                    <li onclick="app.render('kearifanLokal')">Kearifan Lokal</li>
+                    <li onclick="app.render('hubungiKami')">Hubungi Kami</li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Kontak Kami</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Jl. Sentanu No.Km 2, Bumiharjo, Kec. Borobudur, Kabupaten Magelang, Jawa Tengah 56553</p>
+                <p><i class="fab fa-whatsapp"></i> +62812-1588-380</p>
+            </div>
+            <div class="footer-social">
+                <h4>Sosial Media Kami</h4>
+                <div class="social-icons">
+                    <i class="fab fa-tiktok"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="far fa-envelope"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="homestay.js"></script>
+</body>
+</html>
